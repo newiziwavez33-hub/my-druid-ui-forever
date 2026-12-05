@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Druid UI Forever — сборка MY Forever для WoW 1.60.1</title>
+<meta name="description" content="My Druid UI Forever 1.5.6 — центр управления сборкой аддонов MY Forever для World of Warcraft 1.60.1: единая тема окон, раскладка панелей, панель кнопок миникарты и лимит FPS. Тринадцать аддонов, скачивание по отдельности и единым архивом.">
+<meta name="theme-color" content="#070808">
+<link rel="icon" href="assets/img/emblem.png" type="image/png">
+<link rel="preload" href="assets/fonts/MorpheusAlt1Cyr.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/FiraSans_Medium.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+
+<header class="top" id="top">
+  <div class="top-inner">
+    <a class="brand" href="#top" aria-label="My Druid UI Forever — в начало">
+      <img class="brand-crest" src="assets/img/emblem.png" alt="" width="44" height="44">
+      <span class="brand-text">
+        <span class="brand-name">My Druid UI</span>
+        <span class="brand-sub">Forever · 1.60.1</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Разделы">
+      <a href="#overview">Обзор</a>
+      <a href="#suite">Сборка</a>
+      <a href="#features">Возможности</a>
+      <a href="#themes">Темы</a>
+      <a href="#downloads">Скачать</a>
+      <a href="#install">Установка</a>
+    </nav>
+
+    <div class="top-actions">
+      <span class="tag">v1.5.6</span>
+      <a class="btn btn-primary btn-sm" href="downloads/MyDruidUIForever-Suite-v1.5.6.zip" download>Скачать</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Открыть меню">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker"><span class="dot"></span>World of Warcraft · Forever 1.60</p>
+        <h1 id="hero-title" class="display">
+          <span class="line">My Druid</span>
+          <span class="line">UI Forever</span>
+        </h1>
+        <p class="lead">
+          Центр управления сборкой MY Forever: включение модулей, единая тема окон,
+          раскладка панелей и лимит FPS — в одном окне. Тринадцать аддонов,
+          которые говорят на одном визуальном языке.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="downloads/MyDruidUIForever-Suite-v1.5.6.zip" download>
+            Скачать сборку <span class="btn-note">38 МБ</span>
+          </a>
+          <a class="btn btn-ghost" href="#downloads">Файлы по отдельности</a>
+        </div>
+        <dl class="hero-meta">
+          <div><dt>Клиент</dt><dd>1.60.1 · Interface 16001</dd></div>
+          <div><dt>Команда</dt><dd><code>/mdu</code></dd></div>
+          <div><dt>Темы</dt><dd>Прозрачная · Тёмная</dd></div>
+        </dl>
+      </div>
+
+      <figure class="hero-shot">
+        <div class="frame corners">
+          <img src="assets/img/screen-ui.webp" width="1600" height="900"
+               alt="Интерфейс сборки MY Forever в игре: боевые панели, чат, миникарта и трекер заданий">
+          <img class="hero-crest" src="assets/img/emblem.png" alt="" width="112" height="112">
+          <div class="plate">
+            <span class="plate-k">Сборка в бою</span>
+            <span class="plate-v">Элвиннский лес</span>
+          </div>
+        </div>
+        <figcaption class="shot-caption">Так выглядит интерфейс после установки: панели, чат, карта и задания в одном стиле.</figcaption>
+      </figure>
+    </div>
+
+    <div class="wrap">
+      <dl class="stats">
+        <div><dt>Аддонов в сборке</dt><dd class="stat-num">13</dd></div>
+        <div><dt>Темы окон</dt><dd class="stat-num">2</dd></div>
+        <div><dt>Вкладки настроек</dt><dd class="stat-num">3</dd></div>
+        <div><dt>Текущая версия</dt><dd class="stat-num stat-ver">1.5.6</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section class="section" id="overview" aria-labelledby="overview-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">01 — Обзор</p>
+        <h2 id="overview-title" class="display">Не настройки, а ядро</h2>
+        <p class="lede">
+          My Druid UI Forever знает, какие аддоны серии загружены, умеет включать и
+          выключать их без правки файлов, раздаёт единую тему всем окнам и хранит
+          раскладку панелей. Всё остальное — детали, из которых складывается
+          ощущение цельного интерфейса.
+        </p>
+      </div>
+
+      <div class="overview-grid">
+        <div class="prose">
+          <p>
+            Сборка MY Forever выросла из одной идеи: интерфейс не должен выглядеть
+            как набор случайных аддонов. Поэтому у окон общая отделка — внутренняя
+            фаска по кромке, верхний блик, виньетка низа, металлические уголки и
+            линия под заголовком. Слой нейтральный по цвету, поэтому одинаково
+            читается и на прозрачной, и на плотной тёмной подложке.
+          </p>
+          <p>
+            Хаб не подменяет настройки модулей. Он даёт быстрый доступ: показать
+            панель, открыть книгу макросов, прогнать тест боевого текста, закрепить
+            трекер заданий, обновить чат, запустить скан аукциона. Если аддон не
+            установлен, его карточка просто не появляется.
+          </p>
+          <p class="prose-note">
+            Верхняя панель хаба — три вкладки: «Аддоны сборки», «Тема и панели»,
+            «Графика и FPS». Нижняя строка всегда под рукой: перезагрузка
+            интерфейса одной кнопкой.
+          </p>
+        </div>
+
+        <aside class="side-card corners" aria-label="Ключевые факты">
+          <img class="side-cat" src="assets/img/cat.png" alt="Арт кошки друида из сборки" width="256" height="256" loading="lazy">
+          <ul class="facts">
+            <li><span>Ядро</span><b>My Druid UI Forever 1.5.6</b></li>
+            <li><span>Клиент</span><b>WoW Forever 1.60.1</b></li>
+            <li><span>Темы</span><b>Прозрачная, Тёмная</b></li>
+            <li><span>API</span><b>v3 · темы, шрифт, раскладка</b></li>
+            <li><span>Язык</span><b>Русский интерфейс</b></li>
+            <li><span>Обновлено</span><b>5 декабря 2026</b></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUITE -->
+  <section class="section section-alt" id="suite" aria-labelledby="suite-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">02 — Сборка</p>
+        <h2 id="suite-title" class="display">Тринадцать аддонов</h2>
+        <p class="lede">
+          Хаб и двенадцать модулей: боевые панели, баффы, PvP-книга, боевой текст,
+          задания, карта, чат, сумки, комплекты экипировки, аукцион, камера и
+          травничество. Каждый можно ставить отдельно — остальные подхватят общую тему.
+        </p>
+      </div>
+
+      <ol class="addons">
+        <li class="addon addon-core">
+          <span class="idx">01</span>
+          <div class="addon-body">
+            <h3>My Druid UI Forever <span class="badge">ядро</span></h3>
+            <p>Центр управления сборкой: включение модулей, единая тема, размер шрифта окон, раскладка панелей, панель кнопок миникарты и лимит FPS.</p>
+          </div>
+          <span class="ver">1.5.6</span>
+          <a class="dl" href="downloads/MyDruidUIForever-v1.5.6.zip" download aria-label="Скачать My Druid UI Forever 1.5.6">ZIP</a>
+        </li>
+        <li class="addon">
+          <span class="idx">02</span>
+          <div class="addon-body">
+            <h3>My Druid Macro Forever</h3>
+            <p>Боевая макро-панель друида, книга сборок, портреты, кастбары и неймплейты с DoT. Скины панелей: Emerald Dream, Feral Cat, Moon Guardian и другие.</p>
+          </div>
+          <span class="ver">1.0.19</span>
+          <a class="dl" href="downloads/MyDruidMacroForever-v1.0.19.zip" download aria-label="Скачать My Druid Macro Forever 1.0.19">ZIP</a>
+        </li>
+        <li class="addon">
+          <span class="idx">03</span>
+          <div class="addon-body">
+            <h3>My Buffs Forever</h3>
+            <p>Трекер баффов и дебаффов, ядов, болезней и ДоТов, а также сумки, системное меню и полоса опыта в общем стиле.</p>
+          </div>
+          <span class="ver">0.3.20</span>
+          <a class="dl" href="downloads/MyBuffsForever-v0.3.20.zip" download aria-label="Скачать My Buffs Forever 0.3.20">ZIP</a>
+        </li>
+        <li class="addon">
+          <span class="idx">04</span>
+          <div class="addon-body">
+            <h3>My Death Note Forever</h3>
+            <p>Личная книга PvP-врагов: радар, заметки, учёт убийств и смертей, история убийц и боевые баннеры угроз.</p>
+          </div>
+          <span class="ver">1.0.20</span>
+          <a class="dl" href="downloads/MyDeathNoteForever-v1.0.20.zip" download aria-label="Скачать My Death Note Forever 1.0.20">ZIP</a>
+        </li>
+        <li class="addon">
+          <span class="idx">05</span>
+          <div class="addon-body">
+            <h3>My Druid Battle Text Forever</h3>
+            <p>Русифицированный боевой текст: полученный урон слева от цели, нанесённый — справа. Отдельные зоны и тестовый прогон из хаба.</p>
+          </div>
+          <span class="ver">1.0.15</span>
+          <a class="dl" href="downloads/MyDruidBattleTextForever-v1.0.15.zip" download aria-label="Скачать My Druid Battle Text Forever 1.0.15">ZIP</a>
+        </li>
+        <li class="addon">
+          <span class="idx">06</span>
+          <div class="addon-body">
+            <h3>My Druid Quest Forever</h3>
+            <p>Стилизованный трекер заданий по зонам с прогрессом целей, закреплением на экране и собственными настройками.</p>
+          </div>
+          <span class="ver">1.0.14</span>
+          <a class="dl" href="downloads/MyDruidQuestForever-v1.0.14.zip" download aria-label="Скачать My Druid Quest Forever 1.0.14">ZIP</a>
+        </li>
+        <li class="addon">
+          <span class="idx">07</span>
+          <div class="addon-body">
+            <h3>My Druid Map Forever</h3>
+            <p>Квадратная миникарта с веточками и когтями друида, координатами, часами и зумом колесом мыши.</p>
+          </div>
+          <span class="ver">1.1.13</span>
+          <a class="dl" href="downloads/MyDruidMapForever-v1.1.13.zip" download aria-label="Скачать My Druid Map Forever 1.1.13">ZIP</a>
+        </li>
+        <li class="addon">
+          <span class="idx">08</span>
+          <div class="addon-body">
+            <h3>My Druid Chat Forever</h3>
+            <p>Стильный чат с вкладками и ролями, копированием строк, ссылками и короткими каналами.</p>
+          </div>
+          <span class="ver">1.0.15</span>
+          <a class="dl" href="downloads/MyDruidChatForever-v1.0.15.zip" download aria-label="Скачать My Druid Chat Forever 1.0.15">ZIP</a>
+        </li>
+        <li class="addon">
+          <span class="idx">09</span>
+          <div class="addon-body">
+            <h3>My Druid Bags Forever</h3>
+            <p>Автономные сумки, банк и хранилище персонажей: категории, поиск, сортировка и общая тема сборки.</p>
+          </div>
+          <span class="ver">2.1.13</span>
+          <a class="dl" href="downloads/MyDruidBagsForever-v2.1.13.zip" download aria-label="Скачать My Druid Bags Forever 2.1.13">ZIP</a>
+        </li>
+        <li class="addon">
+          <span class="idx">10</span>
+          <div class="addon-body">
+            <h3>My Gear Sets Forever</h3>
+            <p>Менеджер комплектов экипировки: свои наборы, учёт предметов, сравнение характеристик и безопасное переключение вне боя (<code>/mgsf</code>).</p>
+          </div>
+          <span class="ver">1.0.7</span>
+          <a class="dl" href="downloads/MyGearSetsForever-v1.0.7.zip" download aria-label="Скачать My Gear Sets Forever 1.0.7">ZIP</a>
+        </li>
+        <li class="addon">
+          <span class="idx">11</span>
+          <div class="addon-body">
+            <h3>Nostalgia Analyze <span class="badge badge-soft">подключаемый</span></h3>
+            <p>Онлайн-состав гильдии, помощь с квестами и рыночный анализ аукциона в едином стиле MY Forever.</p>
+          </div>
+          <span class="ver">1.2.30</span>
+          <a class="dl" href="downloads/NostalgiaAnalyze-v1.2.30.zip" download aria-label="Скачать Nostalgia Analyze 1.2.30">ZIP</a>
+        </li>
+        <li class="addon">
+          <span class="idx">12</span>
+          <div class="addon-body">
+            <h3>My Camera Forever</h3>
+            <p>Максимальное отдаление камеры колесом мыши: держит предел клиента вместо дефолтных 1.9.</p>
+          </div>
+          <span class="ver">1.0.6</span>
+          <a class="dl" href="downloads/MyCameraForever-v1.0.6.zip" download aria-label="Скачать My Camera Forever 1.0.6">ZIP</a>
+        </li>
+        <li class="addon">
+          <span class="idx">13</span>
+          <div class="addon-body">
+            <h3>lookHerbal <span class="badge badge-soft">подключаемый</span></h3>
+            <p>Учёт трав, руды и рыбы по профессиям: требования навыка и отметки мест лова на карте мира.</p>
+          </div>
+          <span class="ver">1.3.4</span>
+          <a class="dl" href="downloads/lookHerbal-v1.3.4.zip" download aria-label="Скачать lookHerbal 1.3.4">ZIP</a>
+        </li>
+      </ol>
+
+      <p class="fineprint">
+        Версии соответствуют архивам MY Forever на текущий момент. Хаб показывает
+        только те модули, которые установлены и загружены.
+      </p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">03 — Возможности</p>
+        <h2 id="features-title" class="display">Что умеет хаб</h2>
+        <p class="lede">
+          Шесть вещей, ради которых сборка держит отдельное окно: от общего
+          визуального слоя до раскладки и диагностики.
+        </p>
+      </div>
+
+      <div class="cards">
+        <article class="card corners">
+          <span class="card-num">01</span>
+          <h3>Единая тема</h3>
+          <p>«Прозрачная» и «Тёмная» меняют плотность подложки, а не цвет: отделка нейтральная. Тема применяется к уже открытым окнам сборки — без перезагрузки.</p>
+        </article>
+        <article class="card corners">
+          <span class="card-num">02</span>
+          <h3>Мастер настройки</h3>
+          <p>Пошаговый выбор темы, размера текста окон и стартовой раскладки. Мастер учитывает размеры загруженных панелей и ширину экрана, а применяет всё вне боя.</p>
+        </article>
+        <article class="card corners">
+          <span class="card-num">03</span>
+          <h3>Раскладка панелей</h3>
+          <p>Полноэкранный режим <code>/mdu layout</code>: сетка, привязка, координаты, тёмная подложка под панелями и сохранение позиций. Зелёная рамка — панель свободна, красная — закреплена.</p>
+        </article>
+        <article class="card corners">
+          <span class="card-num">04</span>
+          <h3>Кнопки миникарты</h3>
+          <p>Кнопки сторонних аддонов собираются в аккуратную панель с адаптивной сеткой. Она встаёт с той стороны миникарты, где есть место, и не уезжает за край экрана.</p>
+        </article>
+        <article class="card corners">
+          <span class="card-num">05</span>
+          <h3>Лимит FPS</h3>
+          <p>Ограничение кадров без изменения качества изображения. Перед применением сохраняется бэкап графики, кнопка «Восстановить прежние настройки» возвращает всё назад.</p>
+        </article>
+        <article class="card corners">
+          <span class="card-num">06</span>
+          <h3>API и диагностика</h3>
+          <p>API v3 отдаёт список тем, шрифт, управление миникартой и раскладкой. <code>/mdu status</code> показывает версию API, тему, число активных потребителей и очередь.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- THEMES -->
+  <section class="section section-alt" id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">04 — Темы</p>
+        <h2 id="themes-title" class="display">Прозрачная и тёмная</h2>
+        <p class="lede">
+          В каталоге осталось две темы: полупрозрачные панели без рисунка и более
+          плотная тёмная подложка. Обе — со светлым текстом и серыми акцентами.
+        </p>
+      </div>
+
+      <div class="theme-stage" id="themeStage" data-theme-preview="transparent">
+        <div class="mock" aria-hidden="true">
+          <div class="mock-bar">
+            <span class="mock-title">My Druid UI</span>
+            <span class="mock-ver">v1.5.6</span>
+            <span class="mock-x">×</span>
+          </div>
+          <div class="mock-body">
+            <div class="mock-side">
+              <span class="on">Аддоны сборки</span>
+              <span>Тема и панели</span>
+              <span>Графика и FPS</span>
+            </div>
+            <div class="mock-list">
+              <div class="mock-row"><b>My Druid Macro Forever</b><i>1.0.19</i></div>
+              <div class="mock-row"><b>My Buffs Forever</b><i>0.3.20</i></div>
+              <div class="mock-row"><b>My Death Note Forever</b><i>1.0.20</i></div>
+              <div class="mock-row"><b>My Druid Bags Forever</b><i>2.1.13</i></div>
+              <div class="mock-row"><b>My Druid Map Forever</b><i>1.1.13</i></div>
+            </div>
+          </div>
+          <div class="mock-foot">Перезагрузить (/reload)</div>
+        </div>
+
+        <div class="theme-copy">
+          <div class="switcher" role="tablist" aria-label="Тема окна">
+            <button class="sw is-active" role="tab" aria-selected="true" data-theme="transparent">Прозрачная</button>
+            <button class="sw" role="tab" aria-selected="false" data-theme="dark">Тёмная</button>
+          </div>
+          <dl class="theme-facts">
+            <div><dt>Подложка окна</dt><dd id="themeAlpha">76 %</dd></div>
+            <div><dt>Панели внутри</dt><dd id="themePanel">42 %</dd></div>
+            <div><dt>Отделка</dt><dd>Фаска, блик, уголки</dd></div>
+            <div><dt>Текст</dt><dd>Светлый, серые акценты</dd></div>
+          </dl>
+          <p class="theme-note">
+            Нейтральный слой отделки одинаково работает в обеих темах, поэтому
+            переключение не перекрашивает содержимое окон.
+          </p>
+        </div>
+      </div>
+
+      <div class="art-block">
+        <div class="art-head">
+          <h3 class="display">Арт сборки</h3>
+          <p>Фоны тем из папки <code>MyDruidUIForever/Media/Themes</code> и кресты скинов из <code>MyDruidMacroForever/Media/UI</code>.</p>
+        </div>
+        <ul class="art-strip" aria-label="Арт тем сборки">
+          <li>
+            <figure>
+              <img src="assets/img/themes/emerald-dream.webp" alt="Арт темы Emerald Dream: ночная роща в зелёном сумраке" loading="lazy" width="512" height="512">
+              <figcaption><b>Emerald Dream</b><span>Тихая роща, светлячки, зелёный сумрак</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="assets/img/themes/feral-cat.webp" alt="Арт темы Feral Cat: тёмная кожа с оранжевыми рунами" loading="lazy" width="512" height="512">
+              <figcaption><b>Feral Cat</b><span>Кожа, руны и оранжевые трещины</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="assets/img/themes/frostmourne-ice.webp" alt="Арт темы Frostmourne Ice: ледяные прожилки и руны" loading="lazy" width="512" height="512">
+              <figcaption><b>Frostmourne Ice</b><span>Ледяные прожилки и северные руны</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="assets/img/themes/moon-guardian.webp" alt="Арт темы Moon Guardian: ночное небо с полумесяцем" loading="lazy" width="512" height="512">
+              <figcaption><b>Moon Guardian</b><span>Ночное небо, полумесяц и гравировка</span></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="assets/img/themes/obsidian.webp" alt="Арт темы Obsidian: чёрный обсидиан с золотыми сколами" loading="lazy" width="512" height="512">
+              <figcaption><b>Obsidian</b><span>Обсидиан с золотыми сколами</span></figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOADS -->
+  <section class="section" id="downloads" aria-labelledby="downloads-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">05 — Файлы</p>
+        <h2 id="downloads-title" class="display">Скачать</h2>
+        <p class="lede">
+          Один архив со всей сборкой или отдельные аддоны. Внутри каждого ZIP —
+          готовая папка аддона для <code>Interface/AddOns</code>.
+        </p>
+      </div>
+
+      <div class="suite-card corners">
+        <div class="suite-main">
+          <p class="suite-kicker">Полная сборка · 13 аддонов</p>
+          <h3 class="suite-title">MyDruidUIForever-Suite <span>v1.5.6</span></h3>
+          <p class="suite-text">
+            Все тринадцать аддонов одним архивом: хаб, панели, сумки, комплекты
+            экипировки, карта, чат, задания, боевой текст и подключаемые модули.
+            Распакуйте содержимое прямо в папку аддонов клиента.
+          </p>
+          <ul class="suite-tags">
+            <li>ZIP</li>
+            <li>38 МБ</li>
+            <li>5 декабря 2026</li>
+            <li>WoW 1.60.1</li>
+          </ul>
+        </div>
+        <div class="suite-action">
+          <a class="btn btn-primary" href="downloads/MyDruidUIForever-Suite-v1.5.6.zip" download>
+            Скачать сборку <span class="btn-note">38 МБ</span>
+          </a>
+          <p class="suite-hint">Нужен только один модуль? Возьмите его ниже — ядро <code>MyDruidUIForever</code> желательно поставить в любом случае.</p>
+        </div>
+      </div>
+
+      <ul class="dl-grid">
+        <li class="dl-card corners">
+          <div class="dl-head">
+            <span class="dl-name">My Druid UI Forever</span>
+            <span class="badge">ядро</span>
+          </div>
+          <p class="dl-note">Центр сборки, темы, раскладка, FPS</p>
+          <div class="dl-foot">
+            <span class="dl-meta">v1.5.6 · 4,2 МБ</span>
+            <a class="dl-btn" href="downloads/MyDruidUIForever-v1.5.6.zip" download>ZIP</a>
+          </div>
+        </li>
+        <li class="dl-card corners">
+          <div class="dl-head"><span class="dl-name">My Druid Macro Forever</span></div>
+          <p class="dl-note">Боевые панели и книга сборок</p>
+          <div class="dl-foot">
+            <span class="dl-meta">v1.0.19 · 11 МБ</span>
+            <a class="dl-btn" href="downloads/MyDruidMacroForever-v1.0.19.zip" download>ZIP</a>
+          </div>
+        </li>
+        <li class="dl-card corners">
+          <div class="dl-head"><span class="dl-name">My Buffs Forever</span></div>
+          <p class="dl-note">Баффы, дебаффы и ДоТы</p>
+          <div class="dl-foot">
+            <span class="dl-meta">v0.3.20 · 2,1 МБ</span>
+            <a class="dl-btn" href="downloads/MyBuffsForever-v0.3.20.zip" download>ZIP</a>
+          </div>
+        </li>
+        <li class="dl-card corners">
+          <div class="dl-head"><span class="dl-name">My Death Note Forever</span></div>
+          <p class="dl-note">Книга PvP-врагов и радар</p>
+          <div class="dl-foot">
+            <span class="dl-meta">v1.0.20 · 3,5 МБ</span>
+            <a class="dl-btn" href="downloads/MyDeathNoteForever-v1.0.20.zip" download>ZIP</a>
+          </div>
+        </li>
+        <li class="dl-card corners">
+          <div class="dl-head"><span class="dl-name">My Druid Battle Text Forever</span></div>
+          <p class="dl-note">Русифицированный боевой текст</p>
+          <div class="dl-foot">
+            <span class="dl-meta">v1.0.15 · 1,9 МБ</span>
+            <a class="dl-btn" href="downloads/MyDruidBattleTextForever-v1.0.15.zip" download>ZIP</a>
+          </div>
+        </li>
+        <li class="dl-card corners">
+          <div class="dl-head"><span class="dl-name">My Druid Quest Forever</span></div>
+          <p class="dl-note">Трекер заданий по зонам</p>
+          <div class="dl-foot">
+            <span class="dl-meta">v1.0.14 · 2,0 МБ</span>
+            <a class="dl-btn" href="downloads/MyDruidQuestForever-v1.0.14.zip" download>ZIP</a>
+          </div>
+        </li>
+        <li class="dl-card corners">
+          <div class="dl-head"><span class="dl-name">My Druid Map Forever</span></div>
+          <p class="dl-note">Квадратная миникарта</p>
+          <div class="dl-foot">
+            <span class="dl-meta">v1.1.13 · 2,0 МБ</span>
+            <a class="dl-btn" href="downloads/MyDruidMapForever-v1.1.13.zip" download>ZIP</a>
+          </div>
+        </li>
+        <li class="dl-card corners">
+          <div class="dl-head"><span class="dl-name">My Druid Chat Forever</span></div>
+          <p class="dl-note">Чат с вкладками и ролями</p>
+          <div class="dl-foot">
+            <span class="dl-meta">v1.0.15 · 2,0 МБ</span>
+            <a class="dl-btn" href="downloads/MyDruidChatForever-v1.0.15.zip" download>ZIP</a>
+          </div>
+        </li>
+        <li class="dl-card corners">
+          <div class="dl-head"><span class="dl-name">My Druid Bags Forever</span></div>
+          <p class="dl-note">Сумки, банк и хранилище</p>
+          <div class="dl-foot">
+            <span class="dl-meta">v2.1.13 · 2,1 МБ</span>
+            <a class="dl-btn" href="downloads/MyDruidBagsForever-v2.1.13.zip" download>ZIP</a>
+          </div>
+        </li>
+        <li class="dl-card corners">
+          <div class="dl-head"><span class="dl-name">My Gear Sets Forever</span></div>
+          <p class="dl-note">Комплекты экипировки</p>
+          <div class="dl-foot">
+            <span class="dl-meta">v1.0.7 · 2,0 МБ</span>
+            <a class="dl-btn" href="downloads/MyGearSetsForever-v1.0.7.zip" download>ZIP</a>
+          </div>
+        </li>
+        <li class="dl-card corners">
+          <div class="dl-head">
+            <span class="dl-name">Nostalgia Analyze</span>
+            <span class="badge badge-soft">подключаемый</span>
+          </div>
+          <p class="dl-note">Гильдия, квесты и аукцион</p>
+          <div class="dl-foot">
+            <span class="dl-meta">v1.2.30 · 3,1 МБ</span>
+            <a class="dl-btn" href="downloads/NostalgiaAnalyze-v1.2.30.zip" download>ZIP</a>
+          </div>
+        </li>
+        <li class="dl-card corners">
+          <div class="dl-head"><span class="dl-name">My Camera Forever</span></div>
+          <p class="dl-note">Максимальное отдаление камеры</p>
+          <div class="dl-foot">
+            <span class="dl-meta">v1.0.6 · 5,6 КБ</span>
+            <a class="dl-btn" href="downloads/MyCameraForever-v1.0.6.zip" download>ZIP</a>
+          </div>
+        </li>
+        <li class="dl-card corners">
+          <div class="dl-head">
+            <span class="dl-name">lookHerbal</span>
+            <span class="badge badge-soft">подключаемый</span>
+          </div>
+          <p class="dl-note">Учёт трав, руды и рыбы</p>
+          <div class="dl-foot">
+            <span class="dl-meta">v1.3.4 · 2,1 МБ</span>
+            <a class="dl-btn" href="downloads/lookHerbal-v1.3.4.zip" download>ZIP</a>
+          </div>
+        </li>
+      </ul>
+
+      <p class="fineprint">
+        Архивы обновлены 5 декабря 2026 под клиент World of Warcraft Forever 1.60.1.
+        Предыдущие версии с сайта убраны — актуальные файлы всегда на этой странице.
+      </p>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section section-alt" id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">06 — Галерея</p>
+        <h2 id="gallery-title" class="display">Как это выглядит</h2>
+        <p class="lede">
+          Два кадра без обработки: сборка в игре и вкладка «Аддоны сборки» с
+          карточками модулей. Нажмите на кадр, чтобы открыть его целиком.
+        </p>
+      </div>
+
+      <div class="shots">
+        <figure class="shot shot-wide">
+          <button class="zoom" data-full="assets/img/screen-ui.webp" data-caption="Сборка в игре · Элвиннский лес">
+            <img src="assets/img/screen-ui.webp" alt="Полный интерфейс сборки в игре" loading="lazy" width="1600" height="900">
+            <span class="shot-tag">Интерфейс в игре</span>
+          </button>
+          <figcaption>Боевые панели, баффы, чат, миникарта и трекер заданий — одна палитра и одна отделка.</figcaption>
+        </figure>
+        <figure class="shot">
+          <button class="zoom" data-full="assets/img/screen-hub.webp" data-caption="Центр сборки · вкладка «Аддоны сборки»">
+            <img src="assets/img/screen-hub.webp" alt="Окно My Druid UI Forever с вкладкой «Аддоны сборки»" loading="lazy" width="871" height="686">
+            <span class="shot-tag">Центр сборки</span>
+          </button>
+          <figcaption>Статус каждого модуля, кнопки «Показать» и «Выключить», доступ к настройкам и перезагрузке.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTALL -->
+  <section class="section" id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">07 — Установка</p>
+        <h2 id="install-title" class="display">Три шага</h2>
+        <p class="lede">
+          Хаб не требует остальных модулей: поставьте его первым, а сборку
+          добавляйте по вкусу.
+        </p>
+      </div>
+
+      <ol class="steps">
+        <li>
+          <span class="step-num">01</span>
+          <h3>Скачайте архив</h3>
+          <p>MyDruidUIForever-Suite-v1.5.6.zip — 38 МБ, все аддоны сборки. Или отдельный модуль из раздела «Скачать».</p>
+          <a class="btn btn-ghost btn-sm" href="downloads/MyDruidUIForever-Suite-v1.5.6.zip" download>Скачать ZIP</a>
+        </li>
+        <li>
+          <span class="step-num">02</span>
+          <h3>Распакуйте в AddOns</h3>
+          <p>Папки аддонов должны лежать прямо в каталоге аддонов клиента:</p>
+          <code class="path">…\Interface\AddOns\MyDruidUIForever\</code>
+        </li>
+        <li>
+          <span class="step-num">03</span>
+          <h3>Загрузите интерфейс</h3>
+          <p>Введите <code>/reload</code> или перезапустите клиент, затем откройте хаб командой <code>/mdu</code>.</p>
+        </li>
+      </ol>
+
+      <div class="commands">
+        <div class="commands-head">
+          <h3 class="display">Команды</h3>
+          <p>Всё, что нужно в бою и вне его.</p>
+        </div>
+        <dl class="cmd-list">
+          <div><dt><code>/mdu</code></dt><dd>Открыть центр сборки</dd></div>
+          <div><dt><code>/mdu setup</code></dt><dd>Мастер настройки темы, шрифта и раскладки</dd></div>
+          <div><dt><code>/mdu layout</code> · <code>/mdu move</code></dt><dd>Режим раскладки панелей</dd></div>
+          <div><dt><code>/mdu theme dark</code></dt><dd>Сменить тему: <code>transparent</code> или <code>dark</code></dd></div>
+          <div><dt><code>/mdu status</code></dt><dd>Версия API, тема, активные потребители темы</dd></div>
+          <div><dt><code>/mdu reset</code></dt><dd>Сбросить позиции всех окон и панелей</dd></div>
+          <div><dt><code>/mdu reload</code></dt><dd>Перезагрузить интерфейс</dd></div>
+          <div><dt><code>/mgsf</code></dt><dd>Комплекты экипировки My Gear Sets Forever</dd></div>
+        </dl>
+      </div>
+
+      <p class="fineprint">
+        Клиент: World of Warcraft Forever 1.60.1. В TOC указаны интерфейсы
+        16001, 11508 и 11509.
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap wrap-narrow">
+      <div class="section-head">
+        <p class="kicker">08 — Вопросы</p>
+        <h2 id="faq-title" class="display">Коротко о главном</h2>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>Нужно ли ставить все аддоны сборки?</summary>
+          <p>Нет. Хаб работает сам и показывает только те модули, что установлены и загружены. Остальные можно добавить позже — общая тема подхватится при загрузке.</p>
+        </details>
+        <details>
+          <summary>Чем отличаются полная сборка и отдельные архивы?</summary>
+          <p>Suite-архив содержит все тринадцать аддонов сразу. Отдельные ZIP — по одному аддону: удобно, если нужны только сумки, макро-панель или карта. Содержимое папок одинаковое.</p>
+        </details>
+        <details>
+          <summary>Почему после включения аддона нужен /reload?</summary>
+          <p>Клиент загружает аддоны только при старте интерфейса. Хаб переключает состояние и предлагает кнопку «Перезагрузить (/reload)», чтобы не искать команду вручную.</p>
+        </details>
+        <details>
+          <summary>Как сменить тему без окна?</summary>
+          <p><code>/mdu theme transparent</code> или <code>/mdu theme dark</code>. Проверить результат — <code>/mdu status</code>.</p>
+        </details>
+        <details>
+          <summary>Панели разъехались. Что делать?</summary>
+          <p><code>/mdu reset</code> сбрасывает позиции всех окон и панелей, а <code>/mdu layout</code> открывает режим раскладки заново.</p>
+        </details>
+        <details>
+          <summary>На каких клиентах это работает?</summary>
+          <p>World of Warcraft Forever 1.60.1 (Interface 16001); в TOC также указаны 11508 и 11509. Сборка рассчитана на этот клиент и его API.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="closing" aria-label="Скачать">
+    <div class="wrap closing-inner">
+      <img class="closing-crest" src="assets/img/emblem.png" alt="" width="96" height="96" loading="lazy">
+      <div>
+        <h2 class="display">Соберите интерфейс один раз</h2>
+        <p>Одна тема, одна раскладка, одна команда. Остальное — детали, которые вы больше не замечаете.</p>
+      </div>
+      <a class="btn btn-primary" href="downloads/MyDruidUIForever-Suite-v1.5.6.zip" download>Скачать v1.5.6</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <img src="assets/img/emblem.png" alt="" width="40" height="40">
+      <p><b>My Druid UI Forever</b><span>MY Forever · World of Warcraft 1.60.1</span></p>
+    </div>
+    <nav aria-label="Разделы сайта">
+      <h3>Разделы</h3>
+      <a href="#overview">Обзор</a>
+      <a href="#suite">Сборка</a>
+      <a href="#features">Возможности</a>
+      <a href="#themes">Темы</a>
+    </nav>
+    <nav aria-label="Ресурсы">
+      <h3>Ресурсы</h3>
+      <a href="#downloads">Скачать</a>
+      <a href="#install">Установка</a>
+      <a href="#faq">Вопросы</a>
+      <a href="https://www.curseforge.com/wow/search?search=My%20Druid%20UI%20Forever" rel="noopener">CurseForge</a>
+    </nav>
+    <div class="foot-note">
+      <h3>Арт и шрифты</h3>
+      <p>Графика и типографика взяты из папок аддонов сборки. Fira Sans — SIL OFL, Morpheus и LifeCraft — из клиента World of Warcraft.</p>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 MY Forever</span>
+    <span>Не связан с Blizzard Entertainment. World of Warcraft — торговая марка Blizzard Entertainment.</span>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр изображения" hidden>
+  <button class="lb-close" id="lbClose" aria-label="Закрыть">×</button>
+  <figure>
+    <img id="lbImg" src="" alt="">
+    <figcaption id="lbCaption"></figcaption>
+  </figure>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
